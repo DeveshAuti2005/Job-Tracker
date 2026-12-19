@@ -3,14 +3,27 @@ const express = require("express");
 const router = express.Router();
 
 const {
-    createApplication,
-    getApplications
+  createApplication,
+  getApplications,
+  getApplicationById,
+  updateApplication,
+  deleteApplication,
 } = require("../controllers/applicationController");
 
-// Add a new job application
-router.post("/", createApplication);
+const { protect } = require("../middleware/authMiddleware");
 
-// Get all job applications
-router.get("/", getApplications);
+// All application routes require authentication
+router.use(protect);
+
+// Routes for all applications
+router.route("/")
+  .post(createApplication)
+  .get(getApplications);
+
+// Routes for an individual application
+router.route("/:id")
+  .get(getApplicationById)
+  .put(updateApplication)
+  .delete(deleteApplication);
 
 module.exports = router;
