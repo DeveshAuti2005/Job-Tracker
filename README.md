@@ -255,4 +255,19 @@ https://github.com/DeveshAuti2005/Job-Tracker
 
 ---
 
-*Developed as a MERN Stack project to simplify and organize the job application tracking process.*
+## Application Screenshots
+
+### Login Page
+![Login](docs/screenshots/login.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Applications
+![Applications](docs/screenshots/applications.png)
+
+### Add Application
+![Add Application](docs/screenshots/add-application.png)
+
+### Interviews
+![Interviews](docs/screenshots/interviews.png)
