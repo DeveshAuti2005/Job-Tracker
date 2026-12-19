@@ -255,22 +255,7 @@ https://github.com/DeveshAuti2005/Job-Tracker
 
 ---
 
-## Application Screenshots
 
-### Login Page
-![Login](docs/screenshots/login.png)
-
-### Dashboard
-![Dashboard](docs/screenshots/dashboard.png)
-
-### Applications
-![Applications](docs/screenshots/applications.png)
-
-### Add Application
-![Add Application](docs/screenshots/add-application.png)
-
-### Interviews
-![Interviews](docs/screenshots/interviews.png)
 ## 7. AI Development Experience – Code0
 
 Code0 was used as an AI-assisted development tool during the development of JobTrack. It supported different stages of the development lifecycle, including understanding application requirements, React component development, REST API implementation, database integration, authentication, debugging, and testing.
