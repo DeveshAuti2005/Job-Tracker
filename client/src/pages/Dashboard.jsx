@@ -11,7 +11,7 @@ import {
 import API from "../api/axios";
 
 import Sidebar from "../components/Sidebar";
-import StatCard from "../components/StatCard";
+import StatCard from "../components/Statcard";
 import DashboardHeader from "../components/DashboardHeader";
 import ApplicationTable from "../components/ApplicationTable";
 import ApplicationChart from "../components/ApplicationChart";
